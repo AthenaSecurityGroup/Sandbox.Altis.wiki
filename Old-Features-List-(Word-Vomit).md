@@ -191,3 +191,88 @@ Improve LTV and rep updater.
 
 Location data scraper.
 Location reputation.
+
+Persistent player territory
+Player faction reputation
+	Local Reputation and Global Reputation
+	Local Reputation is for each individual Location and will be on a scale from -100 to +100.
+	Global Reputation is for military targets. Will also be on a -100 to +100 scale.
+	Local Reputation is modified by Global Reputation.
+Player faction bank
+Based on previously working implementation.
+Base inventory storage, vehicles, vehicle inventories.
+Players of sufficient rank may order supplies delivered via AI Hurons to the main operating base.
+Players of sufficient may sell captured weapons and vehicles via the logistics huron.
+Player disconnect cleanup.
+Based on previously working implementation.
+Rank restricted slots.
+Based on previously working implementation.
+Trainee platoon for people holding no rank.
+Trainees cannot leave the trainee area.
+In-game promotions.
+	Can be in the Communication Menu, or could be moved to a Control Panel-like interface.
+Player built fortifications:
+Hasty fighting position
+Deliberate fighting position (team leader)
+Rec Hides (squad leader)
+Patrol Bases (Platoon leader/Platoon sergeant)
+Combat Outposts/Field Command Posts (Company Commander/Company Executive Officer/Company Master Sergeant/Company Operations Sergeant)
+Forward Operating Base (Battalion CO/Battalion XO/Battalion FSG)
+Main Operating Base/Tactical Operations Center (Regimental CO/Regimental XO/ Battalion SGM/Brigade CO/Brigade XO/Brigade CSM).
+Based on previously working implementation.
+Player bases serve as both “safe zones” and as targets for enemy attacks. The safe zone keeps enemies from ever spawning within two thousand meters of the base, but whenever enemies attack, they will attack bases that are occupied by players. Whenever eight or more players are within one hundred meters of a player base, there is a dice roll. There is a twenty percent chance of an enemy attack occurring. If the attack is triggered, there begins a three hundred second countdown. After the countdown, players are counted. If there are eight to sixteen players in the base, then the enemy will attack with one platoon. If there are seventeen to twenty four players in the base, then the enemy will attack with two platoons. If there are twenty five or more players in the base, then the enemy will attack with three platoons.
+This system may have to be revisited and redesigned due to changing factors in the core sandbox design, and with how the AAW system will work, but this remains to be seen.
+Enemy AI break contact when casualties are sustained.
+Implemented by the AI Break Contact scripting - 2016-09-28.
+AI Officer
+Use to be determined. This roll may be filled sufficiently by the ACC, depending how robust the ACC bocomes.
+AI Medics
+	No problems foreseen.
+AI Radio Operator (JTAC)
+Helicopter AI is retarded.
+Aircraft will have to be heavily scripted.
+Jobs system
+No problems foreseen.
+Reputation system and consequences.
+	Integrated into AAW module.
+Login multiplier based on reputation.
+No problems foreseen.
+AI spawn based on player position and grid system.
+A combination of the AAW, AES, and ASC systems will fulfill this goal.
+Sectors are four digit grids (1KM square), but scanning of sectors should be 2.2km from group leaders.
+Enemies, civilians, militia, etc., delete if they are more than 2.4km from nearest human player.
+Investigating integrating a cache system. It is unlikely that it will be a custom implementation. I have seen community-made caching systems that look promising.
+Specific enemy AI compositions, based on faction.
+Occupied towns and buildings with pedestrians, vehicles, and traffic.
+Due to framerate considerations this will be VERY sparse; a couple of vehicles, a small handful of civilians per Location type, with more\less depending on the Location size (for example Kavala vs Niri). Antistasi Altis is a prime example of too many civilians and traffic affecting framerates in a bad way.
+Civilian faction police.
+No problems foreseen.
+Login money (each unique ID that logs in per 24 hours grants the company $100 USD).
+No problems foreseen.
+Reputation will turn militia hostile, friendly, or neutral.
+No problems foreseen.
+Players on login will spawn at the base that their nearest parent element has deployed. If a player’s platoon has a deployed patrol base, that’s where the player will spawn, if not, then they will spawn at their company’s combat outpost, if not, then at their battalion’s forward operating base, if not, then at their regiment or brigade’s main operating base or tactical operations center. 
+Based on previously working implementation. May need a slight redesign if the base deployment system is modified for Sandbox v4.
+Players have custom ASG uniforms.
+Based on previously working implementation.
+Players ranks are displayed as custom insignias on their shoulders.
+Based on previously working implementation.
+Player faction owned offroads are all beige color.
+Based on previously working implementation.
+Player faction owned Buzzards are all custom skinned (skin to be determined)
+TBD.
+Medical System
+Based on previously working implementation.
+Replace medical addActions with new hold-button action.
+Drill and ceremony animations.
+As a general rule of thumb, as long as the animation is somewhere in the game we should be able to leverage it. If not in the game, not possible to do.
+Parade Rest
+Chair sitting [?]
+Would possibly work best as an addAction on each chair instead of something tied to the player.
+Earplugs.
+With integrated custom button for enabling\disabling.
+Surrenders or Criminals can run.
+	eventHandler to prevent immediate death when running and to encourage wounding in legs.
+	Unit can topple when hit. Go to wounded animation.
+	Prisoner would need to be treated medically within timeframe.
+	Will then become docile prisoner.
