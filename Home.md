@@ -1,7 +1,5 @@
 *Welcome to the Athena Security Group Sandbox wiki!*
 
-### **[** [[Home]] **|** [[Version-History]] **|** [[Proposed-Features]] **]**
-
 ## What is the *Athena Security Group*?
  In the practical sense Athena Security Group (ASG) is a non-exclusive group that plays scheduled sessions of Arma 3 in a custom-built sandbox campaign (the Sandbox). We are available on Discord, Reddit, and occasionally post videos of our operations on YouTube through our affiliates.
 
