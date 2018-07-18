@@ -6,7 +6,7 @@ Allow elements with certain tools the ability to intercept and retransmit radio 
 
 Artillery counter fire script may end up related to this module.
 
-Possible Components:
+Interesting Components:
 * Extension Cord
 * Laser Designator
 * Metal Wire
