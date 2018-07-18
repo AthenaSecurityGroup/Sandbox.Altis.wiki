@@ -10,6 +10,6 @@
 
  When the campaign begins command staff select a location for deployment into the AO. The expeditionary force (those players on the server when the Campaign starts) will enter the area and establish a permanent base of operations.
 
- Because ASG is a company, it begins each campaign with an company bank balance. Equipment or vehicles that must be requisitioned subtract from this balance, as does each player's death (which subtracts a life insurance adjustable for the deceased's family), and any civil penalties brought against the company.
+ Because ASG is a company, it begins each campaign with a company bank balance. Equipment or vehicles that must be requisitioned subtract from this balance, as does each player's death (which subtracts a life insurance adjustable for the deceased's family), and any civil penalties brought against the company.
 
  Other actions within the AO will contribute money to the company bank account, which will allow more advanced equipment to be requisitioned. The company is paid a nominal fee for the presence of each active force member, and completing objectives and cases also contributes to the pool.
